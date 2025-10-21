@@ -1,0 +1,18 @@
+{
+  "dt": 0.05,
+  "horizon": 400,
+  "episodes": 50,
+  "alpha": 0.02,
+  "lambda_stab": 2.0,
+  "c_decay": 0.05,
+  "wz": 1.0,
+  "wa": 0.05,
+  "wj": 0.02,
+  "u_min": -3.0,
+  "u_max": 3.0,
+  "headway_h": 1.2,
+  "d0": 5.0,
+  "beta": 0.6,
+  "gamma": 0.05,
+  "seed": 7
+}
